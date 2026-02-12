@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
 import { checkLocalLicense } from '@/services/activationService';
 
-export default function Landing() {
-  const { isValid } = checkLocalLicense();
+export default function Landing() {const { isValid } = checkLocalLicense();
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
       <div className="max-w-4xl mx-auto px-6 py-16">
+        {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl font-bold text-gray-900 mb-4">
             Renovation Cost Calculator
@@ -16,6 +16,7 @@ export default function Landing() {
           </p>
         </div>
 
+        {/* Features */}
         <div className="grid md:grid-cols-3 gap-8 mb-16">
           <div className="bg-white p-6 rounded-lg shadow-md">
             <div className="text-3xl mb-4">📊</div>
@@ -24,7 +25,7 @@ export default function Landing() {
               Conservative cost calculations based on industry standards
             </p>
           </div>
-          
+
           <div className="bg-white p-6 rounded-lg shadow-md">
             <div className="text-3xl mb-4">🌍</div>
             <h3 className="text-xl font-semibold mb-2">Regional Pricing</h3>
@@ -32,7 +33,7 @@ export default function Landing() {
               Adjusts for US, EU, UK, and Australian markets
             </p>
           </div>
-          
+
           <div className="bg-white p-6 rounded-lg shadow-md">
             <div className="text-3xl mb-4">⚡</div>
             <h3 className="text-xl font-semibold mb-2">Instant Results</h3>
@@ -42,6 +43,7 @@ export default function Landing() {
           </div>
         </div>
 
+        {/* CTA */}
         <div className="text-center bg-white p-8 rounded-lg shadow-lg">
           {isValid ? (
             <div>
@@ -72,6 +74,7 @@ export default function Landing() {
           )}
         </div>
 
+        {/* Footer Info */}
         <div className="mt-16 text-center text-gray-500 text-sm">
           <p>This is an estimation tool, not a quote.</p>
           <p>Actual costs may vary by contractor, materials, and location.</p>
